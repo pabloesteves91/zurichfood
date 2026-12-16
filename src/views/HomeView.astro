@@ -64,7 +64,7 @@ const copy = {
 >
   <section class="wrap hero-intro">
     <p class="kicker">{SITE.tagline[lang]}</p>
-    <h1><span>{copy.h1a}</span> <em>{copy.h1b}</em></h1>
+    <h1><span>{copy.h1a}</span> <span>{copy.h1b}</span></h1>
     <p class="lead">{copy.intro}</p>
   </section>
 
@@ -144,8 +144,8 @@ const copy = {
 <style>
   .hero-intro { text-align: center; padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3.5rem); }
   .hero-intro h1 { font-size: var(--step-5); margin-top: 1rem; line-height: 1.02; }
-  .hero-intro h1 span, .hero-intro h1 em { display: block; }
-  .hero-intro h1 em { color: var(--accent); }
+  .hero-intro h1 span { display: block; }
+  .hero-intro h1 span + span { color: var(--accent); }
   .hero-intro .lead { max-width: 36rem; margin: 1.5rem auto 0; color: var(--muted); }
 
   .featured {
@@ -153,8 +153,7 @@ const copy = {
     padding-bottom: clamp(2rem, 5vw, 4rem);
   }
   .featured__media { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper); }
-  .featured__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
-  .featured__media:hover img { transform: scale(1.03); }
+  .featured__media img { width: 100%; height: 100%; object-fit: cover; }
   .featured__body { display: grid; gap: 1.25rem; justify-items: start; }
   .featured__body h2 { font-size: var(--step-4); }
   .featured__body h2 a { text-decoration: none; }
@@ -171,21 +170,21 @@ const copy = {
   .cat__count { font-size: 0.82rem; font-weight: 500; margin-top: auto; padding-top: 0.75rem; }
 
   .map-teaser { background: var(--text); color: var(--bg); }
-  .map-teaser__inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; align-items: end; }
-  .map-teaser__num { font-family: var(--serif); font-size: clamp(6rem, 4rem + 10vw, 13rem); line-height: 0.85; color: #c8a868; }
-  .map-teaser .kicker { color: #c8a868; margin-top: 1rem; }
+  .map-teaser__inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; align-items: center; }
+  .map-teaser__num { font-family: var(--serif); font-size: clamp(6rem, 4rem + 10vw, 13rem); line-height: 0.85; color: var(--gold-on-dark); }
+  .map-teaser .kicker { color: var(--gold-on-dark); margin-top: 1rem; }
   .map-teaser h2 { font-size: var(--step-4); }
   .map-teaser__text { color: #c9c3b8; margin-top: 1rem; max-width: 32rem; }
   .map-teaser__areas { list-style: none; padding: 0; margin: 1.5rem 0 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .map-teaser__areas li { border: 1px solid #4a4741; border-radius: 999px; padding: 0.3rem 0.85rem; font-size: 0.82rem; color: #e4dfd6; }
   .map-teaser .btn { background: var(--bg); color: var(--text); border-color: var(--bg); }
-  .map-teaser .btn:hover { background: #c8a868; border-color: #c8a868; color: var(--text); }
+  .map-teaser .btn:hover { background: var(--gold-on-dark); border-color: var(--gold-on-dark); color: var(--text); }
 
   .about-teaser { display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
   .about-teaser__media { aspect-ratio: 2 / 3; overflow: hidden; }
   .about-teaser__media img { width: 100%; height: 100%; object-fit: cover; }
   .about-teaser blockquote { margin: 1.5rem 0 1rem; }
-  .about-teaser blockquote p { font-family: var(--serif); font-size: var(--step-3); line-height: 1.25; font-style: italic; }
+  .about-teaser blockquote p { font-family: var(--serif); font-size: var(--step-3); line-height: 1.25; }
   .about-teaser .btn { margin-top: 2rem; }
 
   @media (max-width: 960px) {
